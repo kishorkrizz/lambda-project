@@ -56,7 +56,7 @@ def lambda_handler(event, context):
         return {'statusCode': 500, 'body': str(e)}
 
     # 5. Write Summary to Destination Bucket
-    destination_bucket = "my-summary-bucket-123" 
+    destination_bucket = "image-thumbnails-bucket-kishore" 
     destination_key = f"summary-{file_key}"
 
     try:
