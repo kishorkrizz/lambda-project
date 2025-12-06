@@ -31,4 +31,4 @@ jobs:
 
     - name: Update Lambda Function Code
       run: |
-        aws lambda update-function-code --function-name DocSummarizer --zip-file fileb://lambda_package.zip
+        aws lambda update-function-code --function-name kish-lamb-github --zip-file fileb://lambda_package.zip
